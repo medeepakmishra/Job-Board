@@ -1,0 +1,16 @@
+# Node
+node_modules/
+.env
+npm-debug.log
+yarn-error.log
+
+# Build outputs
+build/
+dist/
+.next/
+.vite/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
